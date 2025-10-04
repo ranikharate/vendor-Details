@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vendor Payment Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <h1>💰 Vendor Payment Dashboard</h1>
+
+  <div class="summary">
+    <div class="card">Total Paid: <span id="totalPaid">0</span></div>
+    <div class="card">Pending: <span id="totalPending">0</span></div>
+    <div class="card">Partial (1st Date): <span id="firstDatePaid">0</span></div>
+    <div class="card">End of Month: <span id="endMonthPaid">0</span></div>
+    <div class="card">Emergency: <span id="emergencyTotal">0</span></div>
+  </div>
+
+  <div class="buttons">
+    <button id="filterEmergency">Show Emergency Only</button>
+    <button id="showAll">Show All</button>
+  </div>
+
+  <table id="vendorTable">
+    <thead>
+      <tr>
+        <th>Vendor</th>
+        <th>Category</th>
+        <th>Amount</th>
+        <th>Status</th>
+        <th>Date</th>
+        <th>Type</th>
+        <th>Emergency</th>
+        <th>Remarks</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <div class="charts">
+    <canvas id="paymentChart"></canvas>
+    <canvas id="monthlyChart"></canvas>
+  </div>
+
+  <script src="vendors.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
